@@ -59,7 +59,7 @@ gpg --import examples/vodafone-festnetz/beispiel-public-key.asc
 gpg --verify examples/vodafone-festnetz/kuendigung.pdf.asc examples/vodafone-festnetz/kuendigung.pdf
 ```
 
-Das Schema von `letter.json` steht in der Skill-Datei, ein vollständiges Beispiel in [`examples/vodafone-festnetz/letter.json`](examples/vodafone-festnetz/letter.json). Unbekannte Felder werden abgelehnt, Layoutgrenzen (Anschrift 6 Zeilen, max. 2 Unterzeichner …) mit klarer Fehlermeldung geprüft.
+Das Schema von `letter.json` steht in der Skill-Datei, ein vollständiges Beispiel in [`examples/vodafone-festnetz/letter.json`](examples/vodafone-festnetz/letter.json). Unbekannte Felder werden abgelehnt, Layoutgrenzen (Anschrift 6 Zeilen, max. 4 Unterzeichner …) mit klarer Fehlermeldung geprüft.
 
 ## Was rechtlich gilt (kurz)
 

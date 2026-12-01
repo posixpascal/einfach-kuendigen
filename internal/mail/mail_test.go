@@ -196,3 +196,15 @@ func verify(ctx context.Context, t *testing.T, home string, signed []byte) {
 		t.Fatalf("clearsigned text does not verify: %v\n%s", err, out)
 	}
 }
+
+func TestAttachmentNotePlural(t *testing.T) {
+	l := fixture(t)
+	l.Signers = []string{"Anna Eins", "Bernd Zwei"}
+	if got := attachmentNote(l); !strings.Contains(got, "unserer Kündigung") {
+		t.Errorf("want plural, got %q", got)
+	}
+	l.Signers = []string{"Anna Eins"}
+	if got := attachmentNote(l); !strings.Contains(got, "meiner Kündigung") {
+		t.Errorf("want singular, got %q", got)
+	}
+}

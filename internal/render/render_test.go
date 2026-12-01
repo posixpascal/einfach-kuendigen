@@ -194,3 +194,13 @@ func TestWrapSplitsOverlongWords(t *testing.T) {
 		t.Error("splitting lost characters")
 	}
 }
+
+func TestPDFFourSignersInTwoRows(t *testing.T) {
+	l := loadFixture(t)
+	l.Signers = []string{"Anna Eins", "Bernd Zwei", "Clara Drei", "David Vier"}
+	out, err := PDF(l, [][]byte{nil, nil, nil, signaturePNG(t)})
+	if err != nil {
+		t.Fatalf("render: %v", err)
+	}
+	writeDebug(t, "four-signers.pdf", out)
+}

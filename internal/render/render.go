@@ -252,25 +252,35 @@ func (d *doc) paragraph(text, style string) error {
 }
 
 func (d *doc) signatures(names []string, images [][]byte) error {
-	lineY := d.y + signatureHeight - lineHeight
-	for i, name := range names {
-		if err := d.fit("signer name", name, "", headerSize, signatureWidth); err != nil {
-			return err
-		}
-		x := marginLeft + float64(i)*signatureColumn
-		if i < len(images) && images[i] != nil {
-			if err := d.signatureImage(images[i], x, lineY); err != nil {
-				return fmt.Errorf("signature %d: %w", i+1, err)
+	for row := 0; row*signersPerRow < len(names); row++ {
+		if row > 0 {
+			d.y += lineHeight
+			if err := d.breakIfNeeded(signatureHeight + lineHeight); err != nil {
+				return err
 			}
 		}
-		d.pdf.SetStrokeColor(colorMuted.r, colorMuted.g, colorMuted.b)
-		d.pdf.SetLineWidth(0.2)
-		d.pdf.Line(x, lineY, x+signatureWidth, lineY)
-		if err := d.text(name, x, lineY+ascent+1, "", headerSize, colorText); err != nil {
-			return err
+		lineY := d.y + signatureHeight - lineHeight
+		for col := 0; col < signersPerRow && row*signersPerRow+col < len(names); col++ {
+			i := row*signersPerRow + col
+			name := names[i]
+			if err := d.fit("signer name", name, "", headerSize, signatureWidth); err != nil {
+				return err
+			}
+			x := marginLeft + float64(col)*signatureColumn
+			if i < len(images) && images[i] != nil {
+				if err := d.signatureImage(images[i], x, lineY); err != nil {
+					return fmt.Errorf("signature %d: %w", i+1, err)
+				}
+			}
+			d.pdf.SetStrokeColor(colorMuted.r, colorMuted.g, colorMuted.b)
+			d.pdf.SetLineWidth(0.2)
+			d.pdf.Line(x, lineY, x+signatureWidth, lineY)
+			if err := d.text(name, x, lineY+ascent+1, "", headerSize, colorText); err != nil {
+				return err
+			}
 		}
+		d.y = lineY + ascent + 1 + lineHeight
 	}
-	d.y = lineY + ascent + 1 + lineHeight
 	return nil
 }
 

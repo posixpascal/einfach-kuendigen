@@ -136,3 +136,18 @@ func TestDOCXRejects(t *testing.T) {
 		})
 	}
 }
+
+func TestDOCXFourSigners(t *testing.T) {
+	l, err := letter.Load(filepath.Join("..", "..", "testdata", "mietvertrag.json"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	l.Signers = []string{"Anna Eins", "Bernd Zwei", "Clara Drei", "David Vier"}
+	out, err := DOCX(l, nil)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !bytes.Contains(out, []byte("word/document.xml")) {
+		t.Fatal("missing document part")
+	}
+}
