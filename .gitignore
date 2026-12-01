@@ -1,0 +1,5 @@
+# personal data – never commit
+data/profile.json
+out/
+/kuendigen
+.playwright-mcp/

@@ -1,0 +1,17 @@
+{
+  "form": "schriftform",
+  "sender": {"name": "Max Mustermann", "street": "Musterstraße 12", "zip": "12345", "city": "Musterstadt", "email": "max@example.org", "phone": "+49 30 1234567"},
+  "recipient": {"address": ["Hausverwaltung Beispiel GmbH", "z. Hd. Frau Erika Schmidt", "Bahnhofstraße 5", "60311 Frankfurt am Main"], "email": "verwaltung@example.com"},
+  "notation": ["Einschreiben Einwurf"],
+  "references": [{"label": "Mietobjekt", "value": "Musterstraße 12, 2. OG links"}, {"label": "Mieternummer", "value": "M-2024-0815"}],
+  "date": "2026-12-01",
+  "subject": "Kündigung des Mietvertrags vom 15.03.2021 über die Wohnung Musterstraße 12, 2. OG links, 12345 Musterstadt",
+  "salutation": "Sehr geehrte Frau Schmidt,",
+  "body": [
+    "hiermit kündige ich das oben genannte Mietverhältnis fristgerecht zum 28. Februar 2027, hilfsweise zum nächstmöglichen Zeitpunkt.",
+    "Bitte bestätigen Sie mir den Eingang dieser Kündigung sowie das Beendigungsdatum schriftlich. Für die Wohnungsübergabe schlage ich einen Termin in der letzten Februarwoche vor und bitte um Ihre Rückmeldung.",
+    "Die Mietkaution bitte ich nach ordnungsgemäßer Rückgabe der Wohnung und Abrechnung auf folgendes Konto zu überweisen:\nIBAN DE02 1203 0000 0000 2020 51"
+  ],
+  "closing": "Mit freundlichen Grüßen",
+  "signers": ["Max Mustermann", "Erika Mustermann"]
+}

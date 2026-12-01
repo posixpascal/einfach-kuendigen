@@ -1,0 +1,11 @@
+{
+  "sender": {
+    "name": "Max Mustermann",
+    "street": "Musterstraße 12",
+    "zip": "12345",
+    "city": "Musterstadt",
+    "email": "max@example.org",
+    "phone": ""
+  },
+  "gpg_key": ""
+}

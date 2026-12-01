@@ -1,0 +1,27 @@
+{
+  "form": "textform",
+  "sender": { "name": "Max Mustermann", "street": "Musterstraße 12", "zip": "12345", "city": "Musterstadt", "email": "max@example.org", "phone": "+49 30 1234567" },
+  "recipient": { "address": ["Vodafone GmbH", "Kundenbetreuung", "40875 Ratingen"] },
+  "references": [
+    { "label": "Kundennummer", "value": "123456789" },
+    { "label": "Rufnummer", "value": "030 1234567" },
+    { "label": "Anschluss", "value": "Musterstraße 12" }
+  ],
+  "date": "2026-12-01",
+  "subject": "Kündigung meines Festnetz- und Internetvertrags, Kundennummer 123456789",
+  "salutation": "Sehr geehrte Damen und Herren,",
+  "body": [
+    "hiermit kündige ich meinen Festnetz- und Internetvertrag (Kundennummer 123456789, Rufnummer 030 1234567) fristgerecht zum 31. Januar 2027, hilfsweise zum nächstmöglichen Zeitpunkt.",
+    "Bitte bestätigen Sie mir den Eingang dieser Kündigung sowie das Beendigungsdatum in Textform und teilen Sie mir mit, wie ich den Router zurückgeben soll.",
+    "Das erteilte SEPA-Lastschriftmandat widerrufe ich mit Wirkung zum Vertragsende.",
+    "Bitte löschen Sie meine personenbezogenen Daten nach Vertragsende gemäß Art. 17 DSGVO, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Rückgewinnungsanrufe oder -werbung wünsche ich nicht."
+  ],
+  "closing": "Mit freundlichen Grüßen",
+  "email": {
+    "body": [
+      "anbei erhalten Sie meine Kündigung des Festnetz- und Internetvertrags mit der Kundennummer 123456789 zum 31.01.2027.",
+      "Bitte bestätigen Sie mir den Eingang und das Vertragsende kurz per E-Mail und senden Sie mir die Unterlagen für die Rückgabe des Routers.",
+      "Vielen Dank"
+    ]
+  }
+}

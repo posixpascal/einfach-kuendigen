@@ -1,0 +1,27 @@
+An: <E-Mail-Adresse des Empfängers>
+Betreff: Kündigung meines Festnetz- und Internetvertrags, Kundennummer 123456789
+
+Sehr geehrte Damen und Herren,
+
+anbei erhalten Sie meine Kündigung des Festnetz- und Internetvertrags
+mit der Kundennummer 123456789 zum 31.01.2027.
+
+Bitte bestätigen Sie mir den Eingang und das Vertragsende kurz per
+E-Mail und senden Sie mir die Unterlagen für die Rückgabe des Routers.
+
+Vielen Dank
+
+Meine Kündigung vom 1. Dezember 2026 liegt dieser E-Mail zusätzlich als
+PDF bei.
+
+Mit freundlichen Grüßen
+
+Max Mustermann
+Musterstraße 12
+12345 Musterstadt
++49 30 1234567
+max@example.org
+
+Anlage: kuendigung.pdf
+SHA-256:
+68abc2e374b718ba32dd461387b4475cfe6c5beba1bd987d26f70d21877b7244
