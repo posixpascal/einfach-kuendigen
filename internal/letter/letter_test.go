@@ -37,7 +37,8 @@ func TestValidate(t *testing.T) {
 			return l
 		}, "recipient.address"},
 		{"empty body", func(l Letter) Letter { l.Body = []string{""}; return l }, "body needs"},
-		{"too many signers", func(l Letter) Letter { l.Signers = []string{"a", "b", "c"}; return l }, "signers"},
+		{"four signers", func(l Letter) Letter { l.Signers = []string{"a", "b", "c", "d"}; return l }, ""},
+		{"too many signers", func(l Letter) Letter { l.Signers = []string{"a", "b", "c", "d", "e"}; return l }, "signers"},
 		{"too many notations", func(l Letter) Letter { l.Notation = []string{"a", "b", "c"}; return l }, "notation"},
 		{"too many references", func(l Letter) Letter {
 			l.References = make([]Reference, MaxReferences+1)

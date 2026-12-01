@@ -69,7 +69,7 @@ Verzeichnis: `out/<YYYY-MM-DD>-<slug>/letter.json` (slug z. B. `mietvertrag-must
 
 Grenzen (der Renderer bricht sonst mit klarer Fehlermeldung ab – dann kürzen, nicht umgehen):
 - Anschrift max. 6 Zeilen à ~40 Zeichen (Fensterbreite 80 mm). Lange Firmennamen sinnvoll auf zwei Zeilen verteilen.
-- `notation` max. 2, `signers` max. 2 (Namen ~35 Zeichen), `references` max. 7, Werte kurz (~20 Zeichen).
+- `notation` max. 2, `signers` max. 4 (je 2 nebeneinander, Namen ~35 Zeichen), `references` max. 7, Werte kurz (~20 Zeichen).
 - Rücksendezeile (Name · Straße · PLZ Ort) muss in 80 mm passen; bei sehr langen Namen `sender.name` kürzen.
 - `closing` einzeilig. Einzeilige Felder dürfen kein `\n` enthalten; nur `body`-Absätze dürfen umbrechen.
 

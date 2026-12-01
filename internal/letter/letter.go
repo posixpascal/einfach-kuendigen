@@ -20,7 +20,7 @@ const DateLayout = "2006-01-02"
 const (
 	MaxRecipientLines = 6 // Anschriftzone holds six lines
 	MaxNotationLines  = 2 // Zusatz- und Vermerkzone keeps one line for the return address
-	MaxSigners        = 2 // signature columns that fit next to each other
+	MaxSigners        = 4 // two signature columns, up to two rows (e.g. four co-tenants)
 	MaxReferences     = 7 // plus the date row, the Informationsblock must end above the Betreff
 )
 

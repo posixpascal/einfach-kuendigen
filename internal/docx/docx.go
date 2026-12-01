@@ -231,10 +231,16 @@ func (b *builder) signatures(names []string, pngs [][]byte) error {
 		cells[i] = line + para(paraStyle{line: headerLineH, before: 1}, run(name, runStyle{size: 9}))
 	}
 	widths := []float64{signerColumn, contentWidth - signerColumn}
-	if len(cells) == 1 {
-		cells = append(cells, "")
+	for start := 0; start < len(cells); start += len(widths) {
+		row := cells[start:min(start+len(widths), len(cells))]
+		if len(row) == 1 {
+			row = append(row, "")
+		}
+		if start > 0 {
+			b.doc.WriteString(para(paraStyle{line: lineHeight}))
+		}
+		b.doc.WriteString(table(widths, row...))
 	}
-	b.doc.WriteString(table(widths, cells...))
 	return nil
 }
 

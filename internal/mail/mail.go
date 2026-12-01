@@ -111,11 +111,15 @@ func firstNonEmpty(values ...string) string {
 // advance copy; the legally relevant document is the signed original.
 func attachmentNote(l letter.Letter) string {
 	date := letter.FormatDateLong(l.ParsedDate())
+	my, My := "meiner", "Meine"
+	if len(l.SignerNames()) > 1 {
+		my, My = "unserer", "Unsere"
+	}
 	if l.Form == letter.Schriftform {
 		return fmt.Sprintf("Diese E-Mail ist eine Vorabinformation. Das eigenhändig unterschriebene Original "+
-			"meiner Kündigung vom %s erhalten Sie zusätzlich auf dem Postweg; eine Kopie liegt als PDF bei.", date)
+			"%s Kündigung vom %s erhalten Sie zusätzlich auf dem Postweg; eine Kopie liegt als PDF bei.", my, date)
 	}
-	return fmt.Sprintf("Meine Kündigung vom %s liegt dieser E-Mail zusätzlich als PDF bei.", date)
+	return fmt.Sprintf("%s Kündigung vom %s liegt dieser E-Mail zusätzlich als PDF bei.", My, date)
 }
 
 // Text renders the draft with header hints for display and email.txt.

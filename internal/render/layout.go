@@ -61,6 +61,7 @@ const (
 	signatureHeight = 18.0 // free space between closing and signature line
 	signatureWidth  = 65.0
 	signatureColumn = 85.0 // horizontal offset of the second signer
+	signersPerRow   = 2
 
 	// MaxSignaturePixels bounds decoded signature images (decompression bombs).
 	MaxSignaturePixels = 4096 * 2048
